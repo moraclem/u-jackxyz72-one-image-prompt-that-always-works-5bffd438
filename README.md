@@ -8,13 +8,15 @@ Entry for the make.fun bounty
 [One Image Prompt That Always Works](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438).
 
 The program writes a two-line entry. Line 1 is a reusable image-generation
-prompt with a `[subject]` slot: the subject stands by a window in grey
-daylight, photographed straight on, which works for a person, an animal, a
-plant, or an object. Grey daylight and a straight-on camera keep the light
-honest instead of leaning on generic quality words. The scene forces exactly
-one worn, physical detail into the frame — a repair someone made and left —
-and line 2 names that single detail plainly. The whole file stays within
-the 140-character gate.
+prompt with a `[subject]` slot: the subject is lit through a cracked pane
+patched with yellowed tape, against a plain wall, in a close photo. Because
+the prompt fixes the light rather than a pose or a camera angle, it stays
+believable for a person, an animal, a plant, food, or a small object. The
+scene forces exactly one worn, physical detail into the frame — a repair
+someone made and left — and binds it to the subject through the light
+falling past it, instead of leaning on generic quality words. Line 2 names
+that single detail plainly. The whole file stays within the 140-character
+gate.
 
 ## Run
 
